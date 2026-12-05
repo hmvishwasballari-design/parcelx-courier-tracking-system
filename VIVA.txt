@@ -1,0 +1,16 @@
+1. What is Tkinter? Python's standard desktop GUI toolkit.
+2. What is SQLite? An embedded relational database stored in a local file.
+3. What is CRUD? Create, Read, Update, Delete.
+4. Why parameterized queries? Values are bound separately from SQL syntax, preventing SQL injection through values.
+5. What is a primary key? A unique identifier for a record.
+6. What is a foreign key? A reference to a key in another table; tracking_history references consignments.
+7. What is a Treeview? A ttk widget for displaying rows and columns.
+8. Why Spinbox? It allows numeric input with increment/decrement controls.
+9. Why Combobox? It restricts service selection to Standard or Express.
+10. How is PIN validated? re.fullmatch checks six digits with a nonzero first digit.
+11. Why exception handling? To catch invalid input and database or file errors and show alerts.
+12. Why transactions? Booking and initial history, or status and history, must succeed together.
+13. How is cost calculated? Base 50 plus weight times the service rate (40 or 80).
+14. What is ON DELETE CASCADE? Deleting a consignment removes its dependent history.
+15. What is the limitation? Local, manual tracking; no real courier integration.
+DEMO: Book a parcel, search its ID, edit weight, update status, inspect history, export CSV, manage a hub, delete the test parcel.

@@ -1,0 +1,9 @@
+test_crud (test_app.Tests.test_crud) ... ok
+test_hubs (test_app.Tests.test_hubs) ... ok
+test_invalid (test_app.Tests.test_invalid) ... ok
+test_sql (test_app.Tests.test_sql) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
